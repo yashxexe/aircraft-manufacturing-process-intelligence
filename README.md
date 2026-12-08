@@ -17,13 +17,15 @@ python -m pytest -q
 ```
 Open `outputs/dashboard.html` and `outputs/materials_planning_dashboard.html` in a browser.
 
+
 ## Dashboard Preview
 
-### Manufacturing Intelligence
+### Manufacturing Intelligence Dashboard
 ![Manufacturing Dashboard](assets/manufacturing-dashboard.png)
 
-### Material Procurement and CNC Planning
-![Procurement and CNC Dashboard](assets/procurement-dashboard.png)
+### Material Procurement & CNC Planning Dashboard
+![Procurement Dashboard](assets/procurement-dashboard.png)
+
 
 ### Excel Executive Report
 ![Excel KPI Dashboard](assets/excel-dashboard.png)
