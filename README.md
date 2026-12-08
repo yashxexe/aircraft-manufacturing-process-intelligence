@@ -1,40 +1,33 @@
-# Aircraft Manufacturing Process Intelligence | Procurement → Material Traceability → Heat Routing → CNC Selection → Shop Floor → Quality
-
-**Portfolio case study by Yashwanth Kesavalalu Jagadeesh**  
-**Status:** runnable synthetic prototype; engineering assumptions documented. Not an OEM production system.
-
-## Business problem
-Manufacturing process planning is fragmented when engineering BOMs, manufacturing BOMs, production routings, tool allocation and inspection findings live in separate systems. This case study models the full traceable chain and highlights release risks, shop-floor performance, rework and quality.
-
-## Domain relevance
-Aircraft structural details/assemblies, process planning, vendor coordination, shop-floor routing, tool/jig planning and quality management in an AS9100D-style environment. **Synthetic records only; no employer/customer data.**
-
-## Expanded materials, heat-treatment & CNC planning modules
-- Synthetic procurement and traceability including material purchase orders, certificates, supplier status, lot holds and OTIF
-- Aluminium heat-treatment routing **review flags only**; no temperatures/times/recipes or unapproved temper changes
-- Explainable 3/4/5-axis candidate screening with envelope, feature accessibility, indexed rotation and cost estimates
-- New offline multi-chart dashboard, SQL investigations, Power BI DAX build guide and automated tests
-- Technical safety and decision limitations in `docs/MATERIALS_CNC_DESIGN.md`
-
-## Deliverables
-- 10 linked datasets, 1,200 work orders, 6,000 routing operations, EBOM/MBOM structures and inspection records
-- Executable pandas KPI/reconciliation engine and SQLite queries
-- Offline interactive HTML dashboard and exception review CSV
-- Power BI DAX measures and build instructions
-- Automated tests, documented business assumptions and CI
+Project title and overview
+Dashboard screenshots
+Engineering problem and objectives
+System architecture diagram
+Main modules and technologies
+Quick start: Excel-first workflow
+Manufacturing KPI definitions
+Testing and validation
+Presentation and references
+Limitations and future development
 
 ## Quick start (Python 3.11+)
 ```bash
 python -m pip install -r requirements.txt
-python src/materials_engine.py
-python src/build_db.py
-python src/analyze.py
-python src/dashboard.py
-python src/materials_analytics.py
-python src/materials_dashboard.py
+python src/refresh_from_excel.py
 python -m pytest -q
 ```
 Open `outputs/dashboard.html` and `outputs/materials_planning_dashboard.html` in a browser.
+
+## Dashboard Preview
+
+### Manufacturing Intelligence
+![Manufacturing Dashboard](assets/manufacturing-dashboard.png)
+
+### Material Procurement and CNC Planning
+![Procurement and CNC Dashboard](assets/procurement-dashboard.png)
+
+### Excel Executive Report
+![Excel KPI Dashboard](assets/excel-dashboard.png)
+
 
 **Power BI:** `docs/POWER_BI_MATERIALS_PLAN.md` includes a model and DAX measures; a native `.pbix` report is **not included**. Machine selection is preliminary engineering screening only, and the heat-treatment module does not approve any process route.
 
