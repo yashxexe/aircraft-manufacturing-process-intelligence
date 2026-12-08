@@ -1,0 +1,28 @@
+assembly_id,part_no,required_qty,revision_engineering,issued_qty,revision_manufacturing,_merge,exception
+AS-003,AP-0039,2,A,3.0,A,both,Quantity mismatch
+AS-003,AP-0069,2,A,,,left_only,Missing in MBOM
+AS-003,AP-0076,4,B,4.0,Z,both,Revision mismatch
+AS-004,AP-0091,1,B,2.0,B,both,Quantity mismatch
+AS-005,AP-0007,1,B,2.0,B,both,Quantity mismatch
+AS-005,AP-0070,1,B,1.0,Z,both,Revision mismatch
+AS-005,AP-0097,2,B,2.0,Z,both,Revision mismatch
+AS-005,AP-0141,4,A,3.0,A,both,Quantity mismatch
+AS-005,AP-0147,4,A,3.0,A,both,Quantity mismatch
+AS-006,AP-0029,1,C,2.0,C,both,Quantity mismatch
+AS-006,AP-0112,1,B,2.0,B,both,Quantity mismatch
+AS-006,AP-0147,4,A,4.0,Z,both,Revision mismatch
+AS-006,AP-0150,1,A,1.0,Z,both,Revision mismatch
+AS-007,AP-0009,1,A,,,left_only,Missing in MBOM
+AS-007,AP-0047,3,C,4.0,C,both,Quantity mismatch
+AS-008,AP-0023,1,C,2.0,C,both,Quantity mismatch
+AS-009,AP-0012,2,A,3.0,A,both,Quantity mismatch
+AS-009,AP-0104,3,C,2.0,C,both,Quantity mismatch
+AS-009,AP-0112,2,B,3.0,B,both,Quantity mismatch
+AS-014,AP-0016,3,B,,,left_only,Missing in MBOM
+AS-014,AP-0018,2,A,2.0,Z,both,Revision mismatch
+AS-014,AP-0072,2,A,2.0,Z,both,Revision mismatch
+AS-015,AP-0087,3,A,4.0,A,both,Quantity mismatch
+AS-016,AP-0057,3,A,3.0,Z,both,Revision mismatch
+AS-016,AP-0118,3,B,3.0,Z,both,Revision mismatch
+AS-018,AP-0050,2,C,,,left_only,Missing in MBOM
+AS-018,AP-0126,1,A,2.0,A,both,Quantity mismatch

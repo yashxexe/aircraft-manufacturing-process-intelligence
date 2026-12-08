@@ -1,0 +1,241 @@
+heat_request_id,lot_id,part_no,alloy,received_temper,requested_temper,process_document_status,processor_qualified,route_decision,review_reason,engineering_approved,actual_furnace_parameters
+HT-0001,LOT-0001,AP-0001,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0002,LOT-0002,AP-0003,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0003,LOT-0003,AP-0004,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0004,LOT-0004,AP-0006,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0005,LOT-0005,AP-0007,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0006,LOT-0006,AP-0009,Al-2024,T3,T3,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0007,LOT-0007,AP-0010,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0008,LOT-0008,AP-0012,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0009,LOT-0009,AP-0013,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0010,LOT-0010,AP-0015,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0011,LOT-0011,AP-0016,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0012,LOT-0012,AP-0018,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0013,LOT-0013,AP-0019,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0014,LOT-0014,AP-0021,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0015,LOT-0015,AP-0022,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0016,LOT-0016,AP-0024,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0017,LOT-0017,AP-0025,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0018,LOT-0018,AP-0027,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0019,LOT-0019,AP-0028,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0020,LOT-0020,AP-0030,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0021,LOT-0021,AP-0031,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0022,LOT-0022,AP-0033,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0023,LOT-0023,AP-0034,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0024,LOT-0024,AP-0036,Al-2024,T3,T4,Pending,False,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0025,LOT-0025,AP-0037,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0026,LOT-0026,AP-0039,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0027,LOT-0027,AP-0040,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0028,LOT-0028,AP-0042,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0029,LOT-0029,AP-0043,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0030,LOT-0030,AP-0045,Al-2024,T3,T3,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0031,LOT-0031,AP-0046,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0032,LOT-0032,AP-0048,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0033,LOT-0033,AP-0049,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0034,LOT-0034,AP-0051,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0035,LOT-0035,AP-0052,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0036,LOT-0036,AP-0054,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0037,LOT-0037,AP-0055,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0038,LOT-0038,AP-0057,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0039,LOT-0039,AP-0058,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0040,LOT-0040,AP-0060,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0041,LOT-0041,AP-0061,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0042,LOT-0042,AP-0063,Al-2024,T3,T3,Pending,False,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0043,LOT-0043,AP-0064,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0044,LOT-0044,AP-0066,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0045,LOT-0045,AP-0067,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0046,LOT-0046,AP-0069,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0047,LOT-0047,AP-0070,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0048,LOT-0048,AP-0072,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0049,LOT-0049,AP-0073,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0050,LOT-0050,AP-0075,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0051,LOT-0051,AP-0076,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0052,LOT-0052,AP-0078,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0053,LOT-0053,AP-0079,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0054,LOT-0054,AP-0081,Al-2024,T3,T3,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0055,LOT-0055,AP-0082,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0056,LOT-0056,AP-0084,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0057,LOT-0057,AP-0085,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0058,LOT-0058,AP-0087,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0059,LOT-0059,AP-0088,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0060,LOT-0060,AP-0090,Al-2024,T3,T4,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0061,LOT-0061,AP-0091,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0062,LOT-0062,AP-0093,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0063,LOT-0063,AP-0094,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0064,LOT-0064,AP-0096,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0065,LOT-0065,AP-0097,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0066,LOT-0066,AP-0099,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0067,LOT-0067,AP-0100,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0068,LOT-0068,AP-0102,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0069,LOT-0069,AP-0103,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0070,LOT-0070,AP-0105,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0071,LOT-0071,AP-0106,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0072,LOT-0072,AP-0108,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0073,LOT-0073,AP-0109,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0074,LOT-0074,AP-0111,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0075,LOT-0075,AP-0112,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0076,LOT-0076,AP-0114,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0077,LOT-0077,AP-0115,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0078,LOT-0078,AP-0117,Al-2024,T3,T3,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0079,LOT-0079,AP-0118,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0080,LOT-0080,AP-0120,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0081,LOT-0081,AP-0121,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0082,LOT-0082,AP-0123,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0083,LOT-0083,AP-0124,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0084,LOT-0084,AP-0126,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0085,LOT-0085,AP-0127,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0086,LOT-0086,AP-0129,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0087,LOT-0087,AP-0130,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0088,LOT-0088,AP-0132,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0089,LOT-0089,AP-0133,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0090,LOT-0090,AP-0135,Al-2024,T3,T3,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0091,LOT-0091,AP-0136,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0092,LOT-0092,AP-0138,Al-2024,T3,T4,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0093,LOT-0093,AP-0139,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0094,LOT-0094,AP-0141,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0095,LOT-0095,AP-0142,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0096,LOT-0096,AP-0144,Al-2024,T3,T4,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0097,LOT-0097,AP-0145,Al-7075,T6,T6,Approved,False,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0098,LOT-0098,AP-0147,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0099,LOT-0099,AP-0148,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0100,LOT-0100,AP-0150,Al-2024,T3,T4,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0101,LOT-0101,AP-0001,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0102,LOT-0102,AP-0003,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0103,LOT-0103,AP-0004,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0104,LOT-0104,AP-0006,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0105,LOT-0105,AP-0007,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0106,LOT-0106,AP-0009,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0107,LOT-0107,AP-0010,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0108,LOT-0108,AP-0012,Al-2024,T3,T4,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0109,LOT-0109,AP-0013,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0110,LOT-0110,AP-0015,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0111,LOT-0111,AP-0016,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0112,LOT-0112,AP-0018,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0113,LOT-0113,AP-0019,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0114,LOT-0114,AP-0021,Al-2024,T3,T3,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0115,LOT-0115,AP-0022,Al-7075,T6,T6,Approved,False,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0116,LOT-0116,AP-0024,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0117,LOT-0117,AP-0025,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0118,LOT-0118,AP-0027,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0119,LOT-0119,AP-0028,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0120,LOT-0120,AP-0030,Al-2024,T3,T4,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0121,LOT-0121,AP-0031,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0122,LOT-0122,AP-0033,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0123,LOT-0123,AP-0034,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0124,LOT-0124,AP-0036,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0125,LOT-0125,AP-0037,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0126,LOT-0126,AP-0039,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0127,LOT-0127,AP-0040,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0128,LOT-0128,AP-0042,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0129,LOT-0129,AP-0043,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0130,LOT-0130,AP-0045,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0131,LOT-0131,AP-0046,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0132,LOT-0132,AP-0048,Al-2024,T3,T4,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0133,LOT-0133,AP-0049,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0134,LOT-0134,AP-0051,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0135,LOT-0135,AP-0052,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0136,LOT-0136,AP-0054,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0137,LOT-0137,AP-0055,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0138,LOT-0138,AP-0057,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0139,LOT-0139,AP-0058,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0140,LOT-0140,AP-0060,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0141,LOT-0141,AP-0061,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0142,LOT-0142,AP-0063,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0143,LOT-0143,AP-0064,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0144,LOT-0144,AP-0066,Al-2024,T3,T4,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0145,LOT-0145,AP-0067,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0146,LOT-0146,AP-0069,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0147,LOT-0147,AP-0070,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0148,LOT-0148,AP-0072,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0149,LOT-0149,AP-0073,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0150,LOT-0150,AP-0075,Al-2024,T3,T3,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0151,LOT-0151,AP-0076,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0152,LOT-0152,AP-0078,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0153,LOT-0153,AP-0079,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0154,LOT-0154,AP-0081,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0155,LOT-0155,AP-0082,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0156,LOT-0156,AP-0084,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0157,LOT-0157,AP-0085,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0158,LOT-0158,AP-0087,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0159,LOT-0159,AP-0088,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0160,LOT-0160,AP-0090,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0161,LOT-0161,AP-0091,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0162,LOT-0162,AP-0093,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0163,LOT-0163,AP-0094,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0164,LOT-0164,AP-0096,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0165,LOT-0165,AP-0097,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0166,LOT-0166,AP-0099,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0167,LOT-0167,AP-0100,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0168,LOT-0168,AP-0102,Al-2024,T3,T4,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0169,LOT-0169,AP-0103,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0170,LOT-0170,AP-0105,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0171,LOT-0171,AP-0106,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0172,LOT-0172,AP-0108,Al-2024,T3,T4,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0173,LOT-0173,AP-0109,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0174,LOT-0174,AP-0111,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0175,LOT-0175,AP-0112,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0176,LOT-0176,AP-0114,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0177,LOT-0177,AP-0115,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0178,LOT-0178,AP-0117,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0179,LOT-0179,AP-0118,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0180,LOT-0180,AP-0120,Al-2024,T3,T4,Pending,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0181,LOT-0181,AP-0121,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0182,LOT-0182,AP-0123,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0183,LOT-0183,AP-0124,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0184,LOT-0184,AP-0126,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0185,LOT-0185,AP-0127,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0186,LOT-0186,AP-0129,Al-2024,T3,T3,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0187,LOT-0187,AP-0130,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0188,LOT-0188,AP-0132,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0189,LOT-0189,AP-0133,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0190,LOT-0190,AP-0135,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0191,LOT-0191,AP-0136,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0192,LOT-0192,AP-0138,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0193,LOT-0193,AP-0139,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0194,LOT-0194,AP-0141,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0195,LOT-0195,AP-0142,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0196,LOT-0196,AP-0144,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0197,LOT-0197,AP-0145,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0198,LOT-0198,AP-0147,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0199,LOT-0199,AP-0148,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0200,LOT-0200,AP-0150,Al-2024,T3,T4,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0201,LOT-0201,AP-0001,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0202,LOT-0202,AP-0003,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0203,LOT-0203,AP-0004,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0204,LOT-0204,AP-0006,Al-2024,T3,T4,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0205,LOT-0205,AP-0007,Al-7075,T6,T6,Approved,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0206,LOT-0206,AP-0009,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0207,LOT-0207,AP-0010,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0208,LOT-0208,AP-0012,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0209,LOT-0209,AP-0013,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0210,LOT-0210,AP-0015,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0211,LOT-0211,AP-0016,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0212,LOT-0212,AP-0018,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0213,LOT-0213,AP-0019,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0214,LOT-0214,AP-0021,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0215,LOT-0215,AP-0022,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0216,LOT-0216,AP-0024,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0217,LOT-0217,AP-0025,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0218,LOT-0218,AP-0027,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0219,LOT-0219,AP-0028,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0220,LOT-0220,AP-0030,Al-2024,T3,T4,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0221,LOT-0221,AP-0031,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0222,LOT-0222,AP-0033,Al-2024,T3,T3,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0223,LOT-0223,AP-0034,Al-7075,T6,T6,Approved,False,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0224,LOT-0224,AP-0036,Al-2024,T3,T4,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0225,LOT-0225,AP-0037,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0226,LOT-0226,AP-0039,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0227,LOT-0227,AP-0040,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0228,LOT-0228,AP-0042,Al-2024,T3,T4,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0229,LOT-0229,AP-0043,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0230,LOT-0230,AP-0045,Al-2024,T3,T3,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0231,LOT-0231,AP-0046,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0232,LOT-0232,AP-0048,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0233,LOT-0233,AP-0049,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0234,LOT-0234,AP-0051,Al-2024,T3,T3,Pending,True,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0235,LOT-0235,AP-0052,Al-7075,T6,T6,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0236,LOT-0236,AP-0054,Al-2024,T3,T4,Approved,True,ENGINEERING_REVIEW,"Check material form, alloy, starting temper, drawing and authorized process route",No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0237,LOT-0237,AP-0055,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0238,LOT-0238,AP-0057,Al-2024,T3,T3,Approved,True,NO_TREATMENT_PROPOSED,Material already identified with requested temper; confirm certificates,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0239,LOT-0239,AP-0058,Al-7075,T6,T6,Approved,True,HOLD,Material certificate not verified,No,NOT STORED - APPROVED SPEC REQUIRED
+HT-0240,LOT-0240,AP-0060,Al-2024,T3,T4,Pending,False,HOLD,Missing approved process document or qualified external processor,No,NOT STORED - APPROVED SPEC REQUIRED

@@ -1,0 +1,6 @@
+machine_id,axis_count,accessible_directions,max_envelope_mm,hourly_cost_eur,available_hours_week
+MC-3A,3,1,650,65,105
+MC-3B,3,1,900,75,100
+MC-4A,4,4,720,95,85
+MC-5A,5,8,800,135,70
+MC-5B,5,8,1200,170,60

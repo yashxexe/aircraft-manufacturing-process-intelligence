@@ -1,0 +1,11 @@
+{
+  "work_orders": 1200,
+  "on_time_delivery_pct": 54.17,
+  "first_time_right_pct": 79.92,
+  "rework_hours": 1048.91,
+  "routing_actual_hours": 35120.31,
+  "routing_plan_hours": 33453.87,
+  "routing_variance_pct": 4.98,
+  "bom_exception_lines": 27,
+  "bom_line_count": 270
+}

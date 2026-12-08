@@ -1,0 +1,9 @@
+-- Import CSV tables as named. Create a 1:* relationship: work_orders[work_order] to inspections[work_order] and operations[work_order].
+Work Orders = DISTINCTCOUNT(work_orders[work_order])
+On Time Work Orders = CALCULATE(DISTINCTCOUNT(work_orders[work_order]), FILTER(work_orders, work_orders[actual_finish] <= work_orders[planned_finish]))
+OTD % = DIVIDE([On Time Work Orders], [Work Orders])
+Failed Work Orders = CALCULATE(DISTINCTCOUNT(inspections[work_order]),inspections[result]="Fail")
+FTR % = 1 - DIVIDE([Failed Work Orders],[Work Orders])
+Rework Hours = SUM(work_orders[rework_hours])
+Routing Variance Hours = SUM(operations[actual_hours]) - SUM(operations[planned_hours])
+-- Ensure Power Query assigns date type to finishes, whole-number to quantities, and decimal to hours.

@@ -1,0 +1,19 @@
+supplier_id,supplier_name,lead_time_days,qualification_status
+MAT-S01,Fictional Metals Supplier 01,18,Approved
+MAT-S02,Fictional Metals Supplier 02,22,Approved
+MAT-S03,Fictional Metals Supplier 03,26,Approved
+MAT-S04,Fictional Metals Supplier 04,30,Approved
+MAT-S05,Fictional Metals Supplier 05,34,Approved
+MAT-S06,Fictional Metals Supplier 06,38,Approved
+MAT-S07,Fictional Metals Supplier 07,42,Pending Review
+MAT-S08,Fictional Metals Supplier 08,46,Approved
+MAT-S09,Fictional Metals Supplier 09,50,Approved
+MAT-S10,Fictional Metals Supplier 10,54,Approved
+MAT-S11,Fictional Metals Supplier 11,58,Approved
+MAT-S12,Fictional Metals Supplier 12,62,Approved
+MAT-S13,Fictional Metals Supplier 13,66,Approved
+MAT-S14,Fictional Metals Supplier 14,70,Pending Review
+MAT-S15,Fictional Metals Supplier 15,74,Approved
+MAT-S16,Fictional Metals Supplier 16,78,Approved
+MAT-S17,Fictional Metals Supplier 17,82,Approved
+MAT-S18,Fictional Metals Supplier 18,86,Approved

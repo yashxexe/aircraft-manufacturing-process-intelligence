@@ -1,0 +1,15 @@
+{
+  "material_po_lines": 360,
+  "material_spend_eur": 3513661.13,
+  "material_on_time_pct": 31.94,
+  "material_otif_pct": 22.78,
+  "traceability_hold_lots": 108,
+  "heat_treatment_status_counts": {
+    "ENGINEERING_REVIEW": 34,
+    "HOLD": 96,
+    "NO_TREATMENT_PROPOSED": 110
+  },
+  "cnc_plans": 240,
+  "cnc_manual_reviews": 63,
+  "cnc_preliminary_recommendations": 177
+}
