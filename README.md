@@ -1,47 +1,51 @@
-Project title and overview
-Dashboard screenshots
-Engineering problem and objectives
-System architecture diagram
-Main modules and technologies
-Quick start: Excel-first workflow
-Manufacturing KPI definitions
-Testing and validation
-Presentation and references
-Limitations and future development
+# Aerospace Manufacturing Process Intelligence
 
-## Quick start (Python 3.11+)
-```bash
-python -m pip install -r requirements.txt
-python src/refresh_from_excel.py
-python -m pytest -q
+**Excel-driven aerospace manufacturing analytics and process-planning portfolio**  
+**Yashwanth Kesavalalu Jagadeesh** · Python · Excel · SQLite · Plotly · HTML
+
+A runnable **synthetic case study** inspired by aircraft structural manufacturing and process planning. The platform connects material procurement, traceability, aluminium heat-treatment review, CNC machine-axis screening, EBOM/MBOM reconciliation, production routing and quality KPIs. It uses Excel as the editable source of truth, Python for validation and calculations, SQLite for linked analysis, and light-themed HTML and Excel reports for management review.
+
+> **Portfolio scope:** All data is simulated. The system is not deployed to an aircraft manufacturer, does not certify materials or approve manufacturing processes, and must not be used for safety-critical engineering decisions.
+
+## Dashboard previews
+
+### Manufacturing overview
+![Manufacturing overview](assets/manufacturing-dashboard.png)
+
+### Materials, procurement and CNC planning
+![Materials and CNC](assets/procurement-dashboard.png)
+
+### Excel executive dashboard
+![Excel executive dashboard](assets/excel-dashboard.png)
+
+**Note:** The screenshots show the earlier chart-loading issue. Replace the first two images with fresh captures after running the corrected chart renderer.
+
+## How the system works
+
+```text
+Excel master workbook (nine editable data sheets)
+       │
+       ▼
+Python: validate existing records and relationships
+       │
+       ├──► normalized CSV datasets
+       ▼
+SQLite: linked manufacturing records
+       │
+       ▼
+Python: OTD, FTR proxy, OTIF, routing and BOM analysis
+       │
+       ├──► HTML manufacturing dashboard
+       ├──► HTML material / CNC dashboard
+       ├──► Excel executive KPI report
+       └──► exception and supplier review reports
 ```
-Open `outputs/dashboard.html` and `outputs/materials_planning_dashboard.html` in a browser.
 
+Full architecture and source information: [Architecture](docs/ARCHITECTURE.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Theory and references](docs/THEORY_AND_REFERENCES.md) · [Architecture presentation](presentation/Aerospace_Manufacturing_Architecture_And_References.pptx).
 
-## Dashboard Preview
+## Quick start (Windows / Python 3.11+)
 
-### Manufacturing Intelligence Dashboard
-![Manufacturing Dashboard](assets/manufacturing-dashboard.png)
-
-### Material Procurement & CNC Planning Dashboard
-![Procurement Dashboard](assets/procurement-dashboard.png)
-
-
-### Excel Executive Report
-![Excel KPI Dashboard](assets/excel-dashboard.png) 
-
-
-**Power BI:** `docs/POWER_BI_MATERIALS_PLAN.md` includes a model and DAX measures; a native `.pbix` report is **not included**. Machine selection is preliminary engineering screening only, and the heat-treatment module does not approve any process route.
-
-## Repo navigation
-`data/` synthetic sources · `src/` ETL/analytics/dashboard · `sql/` business queries · `docs/` architecture and walkthrough · `outputs/` generated deliverables · `powerbi_dax.txt` optional measures.
-
-## Evidence / limitations
-Results are derived from fixed-seed synthetic data, not real aerospace production KPIs. FTR is defined as no failed inspection at order level. The project is not certified, validated for safety-critical release, or deployed to a manufacturer.
-
-## Excel + Python + SQL + HTML integrated edition
-
-Edit the **master Excel data source**, validate and import it into Python-generated analytics and SQLite, then refresh **both HTML dashboards and the Excel KPI report**.
+Install Python, then open a terminal **in the repository root**:
 
 ```powershell
 python -m pip install -r requirements.txt
@@ -49,18 +53,49 @@ python src/refresh_from_excel.py
 python -m pytest -q
 ```
 
-Open `excel/Aerospace_Manufacturing_Master.xlsx` to edit the scenario, and `outputs/Aerospace_KPI_Report.xlsx` to view the generated Excel summary. See [`docs/EXCEL_WORKFLOW.md`](docs/EXCEL_WORKFLOW.md) for controlled-editing rules, scope, reproducibility and important safety limitations.
+Open the results:
 
-**Do not run `src/materials_engine.py` after editing Excel**: it resets synthetic materials/CNC scenario CSVs.
+```powershell
+Start-Process '.\outputs\dashboard.html'
+Start-Process '.\outputs\materials_planning_dashboard.html'
+Start-Process '.\outputs\Aerospace_KPI_Report.xlsx'
+```
 
-### Windows users
+The Excel master is at [`excel/Aerospace_Manufacturing_Master.xlsx`](excel/Aerospace_Manufacturing_Master.xlsx). To change a scenario, edit an **existing row**, save and close the workbook, and rerun `python src/refresh_from_excel.py`. Alternatively, double-click `RUN_ON_WINDOWS.bat`. **Do not rerun `src/materials_engine.py` after editing Excel**: it resets the generated material/CNC datasets. See [Excel workflow](docs/EXCEL_WORKFLOW.md) for controlled-editing limitations.
 
-First install the requirements: `python -m pip install -r requirements.txt`. To refresh from the Excel master, save/close the workbook and double-click [`RUN_ON_WINDOWS.bat`](RUN_ON_WINDOWS.bat). No extra Excel Python package is required for the supplied master and report templates. This edition supports editing **existing rows** only, not adding/removing records.
+## Engineering coverage
 
-> **Portfolio accuracy:** Python analytics, SQLite, editable Excel inputs, HTML dashboards, and an Excel KPI report are implemented. A `.pbix` report, enterprise ERP/MES integration, multiuser synchronization, industrial process approval, and live AI copilot are not included in this repository.
+| Module | Implemented demonstration |
+| --- | --- |
+| Material procurement | Purchase orders, supplier metrics, costs, on-time and OTIF indicators |
+| Traceability | Material-lot and certification review flags |
+| Heat treatment | Alloy/temper request screening and review/hold status, **not** heat-treatment recipes or approvals |
+| CNC process planning | Preliminary 3-, 4- and 5-axis candidate screening with manual review requirements |
+| Engineering vs manufacturing BOM | Missing/extra items, quantity and revision discrepancies |
+| Production routing | Planned vs actual operation hours by work center |
+| Quality | Inspection-derived FTR proxy, defect categories and rework |
+| Reporting | Offline Plotly HTML dashboards, Excel KPI report, CSV investigations |
 
-## Bright executive dashboard (light theme)
+## KPI definitions
 
-The report now includes an original bright, card-based design inspired by clear mobile/desktop design conventions. The HTML reports have sidebar navigation and responsive KPI cards; the Excel KPI output includes a `Light_Dashboard` sheet with linked cards and charts.
+- **On-time delivery (OTD):** percentage of completed work orders with actual finish on or before planned finish, per order.
+- **First-time-right (FTR proxy):** percentage of work orders without any failed inspection; **not** an industry-certified first-pass yield measure.
+- **Material OTIF:** percentage of procurement lines received on time and in full.
+- **Routing variance:** `(actual operation hours - planned operation hours) / planned operation hours × 100`.
+- **BOM exceptions:** missing/extra lines plus revision or quantity mismatches.
 
-Open `outputs/dashboard.html`, `outputs/materials_planning_dashboard.html`, and the `Light_Dashboard` worksheet in `outputs/Aerospace_KPI_Report.xlsx`. Detailed design notes: `docs/LIGHT_DASHBOARD_DESIGN.md`.
+Example synthetic scenario: **1,200 work orders**, **6,000 routing operations**, **360 material PO lines**, **54.17% OTD**, **79.92% FTR proxy**, **22.78% material OTIF**, and **27 BOM exception lines**. Results change when valid source records are updated.
+
+## Validation and technical documentation
+
+- Automated tests: `python -m pytest -q`.
+- Detailed engineering constraints: [Materials and CNC design](docs/MATERIALS_CNC_DESIGN.md).
+- Dashboard design: [Light dashboard design](docs/LIGHT_DASHBOARD_DESIGN.md).
+- Theoretical context: [Theory and references](docs/THEORY_AND_REFERENCES.md).
+- Power BI modeling and DAX are **guides only**: [Power BI materials plan](docs/POWER_BI_MATERIALS_PLAN.md). No native `.pbix` report is included.
+
+## Known limitations and roadmap
+
+This is a local, single-user, read-only-report prototype. The Excel workflow edits existing rows; it does not yet support inserting or deleting records, live ERP/MES connections, model-driven AI agents, multiuser synchronization, or engineering release approval. CNC and heat-treatment outputs always require qualified engineering review.
+
+**Recommended next extensions:** verified dashboard chart previews, broader Excel create/delete workflows, native Power BI, governed source-data versioning and deployment automation.
