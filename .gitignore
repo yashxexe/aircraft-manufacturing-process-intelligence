@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Excel temporary files
+~$*.xlsx
+~$*.xlsm
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local logs and temporary backups
+*.log
+*.tmp
+outputs/excel_sync_backup/
