@@ -28,7 +28,7 @@ Open `outputs/dashboard.html` and `outputs/materials_planning_dashboard.html` in
 
 
 ### Excel Executive Report
-![Excel KPI Dashboard](assets/excel-dashboard.png)
+![Excel KPI Dashboard](assets/excel-dashboard.png) 
 
 
 **Power BI:** `docs/POWER_BI_MATERIALS_PLAN.md` includes a model and DAX measures; a native `.pbix` report is **not included**. Machine selection is preliminary engineering screening only, and the heat-treatment module does not approve any process route.
